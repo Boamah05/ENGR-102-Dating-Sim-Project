@@ -75,11 +75,11 @@ def background_img(val, endCheck):
             if endCheck == True: # Good Ending
                 screen.fill("white")
                 ending_color = "black"
-                ending_text = "GOOD ENDING SCREEN WIP"
+                ending_text = "GOOD ENDING"
             elif endCheck == False: # Bad Ending
                 screen.fill("black")
                 ending_color = "white"
-                ending_text = "BAD ENDING SCREEN WIP"
+                ending_text = "BAD ENDING"
 
             font.size = 25
             font.render_to(screen, (endingx, endingy - 20), ending_text, ending_color)
@@ -222,7 +222,9 @@ def bubble_new_line(message, max_width, max_lines = None, text_font = None):
 
     return rendered if max_lines == None else rendered[:max_lines]
 
-def draw_bubbleBox(storyline, dialogue, progress, mouse_pos):
+def draw_bubbleBox(storyline, dialogue, progress):
+
+    mouse_pos = pygame.mouse.get_pos()
 
     ''' Draw dialogue responses and clickable choices.'''
 
@@ -639,7 +641,7 @@ def main():
             nextDialogue(dialogue, progress, storyline)
 
         if choice != None:
-            draw_bubbleBox(storyline, dialogue, progress, mouse_pos)
+            draw_bubbleBox(storyline, dialogue, progress)
     
         pygame.display.update()
         clock.tick(60)
@@ -672,7 +674,7 @@ if __name__ == "__main__":
     whimsical_font = pygame.freetype.SysFont(whimsical_tuple[3], 30)
 
     # Take lines from dialogue files
-    with open(os.path.join("dating_text", "chat_dialogue.txt"), "r") as chatFile, open(
+    with open(os.path.join("dating_text", "chatgpt_dialogue.txt"), "r") as chatFile, open(
         os.path.join("dating_text", "claude_dialogue.txt"), "r") as claudeFile:
 
         chatLines = [i.strip() for i in chatFile.readlines()]
