@@ -1,27 +1,134 @@
-STORY START
+00 Hey there! A0
+00 I don't wanna talk to you B0
 
-00 Hello A0
-00 Hi! B0
+A0 Hey there! How are you? C0
+C0 It's going well! A1
+C0 It could be better B1
 
-A0 Hello C0
-C0 How are you? A1
-C0 Hey. B1
+A1 That's really good to hear! C1
+C1 Yep! A4
+C1 Soooo... Ya wanna date??? B3
 
-B0 Hi! D0
-D0 Woah, exclamation marks A2
-D0 Hey B1
+B0 But... the game literally just started D0
+D0 I know A2
+D0 Fine, I'll restart B2
 
-A1 Good! C1
-C1 Niceee A2
-C1 Good to hear B2
+B1 If you're comfortable with telling me, mind telling me what's up? D9
+D9 On second thought, I'm alright A17
+D9 I'm open to talk A14
 
-B1 empty CONTINUE
+A14 I AINT WRITING A WHOLE NOTHER STORYLINE FOR A DEMO D10
+D10 huh? BADEND
+D10 bruh BADEND
 
-A2 Yup! D1
-D1 Let's end this A3
-D1 :) B2
+A17 It's alright, it'd be strange to tell a program about your worries, not sad about that one bit... D11
+D11 Are you... by chance a tsundere? BADEND
+D11 Huh?
 
-A3 empty BREAK
-B2 empty CONTINUE
+A12 Are you sure? C10
+C10 I am B12
+C10 Maybe not A15
 
-STORY END
+A15 Don't feel pressured to say a thing. I'll always be here to lend an ear. D12
+D12 Didn't ask B13
+
+B13 :( C11
+C11 :) BADEND
+
+B11 It's alright if you don't want to talk.
+Thank you for understanding
+
+A2 But... there was so much effort put into the game... C2
+C2 Then, I'll restart B2
+C2 ok? A3
+
+A3 Even if I told you that entering "kpop" in the text box puts on kpop music? D1
+D1 What textbox? A18
+D1 I'll give the game another chance B2
+
+A18 Oh yeah. The demo's dialogue is kinda sorta not updated. But a playtester said the text box wasn't good. D14
+D14 So there's no incentive to keep playing BADEND
+D14 I see B18
+
+B18 Uhh. You gonna reset? C15
+C15 Nah BADEND
+C15 Sureee B2
+
+B2 Thank you! ^^ C14
+C14 No problem! B16
+C14 Changed my mind. Don't wanna play. BADEND
+
+B16 How are you? C0
+
+A4 Yep! C3
+C3 Can you start a conversation? It's getting kinda awkward... A5
+C3 Yep! B4
+
+B3 I get that this is a dating simulator, but you're being a little too forward (if ya catch my drift) D2
+D2 Are you playing hard to get? BADEND
+D2 Sorry. Your feelings matter too. A13
+
+B4 Yep! D4
+D4 Let's lock in. A5
+D4 Yep! B6
+
+A5 Of course! What's your favorite color? D3
+D3 Pomegranate B5
+D3 Melon B5
+
+B5 Huh... I kinda expected a basic color, but I guess that makes you unique! C4
+C4 That answer was against my will A8
+C4 Thanks! What's yours? B17
+
+B17 Never needed to have a favorite color. Anyways, what's the color of your eyes? D5
+D5 Brown A6
+D5 Ain't slick buddy BADEND
+
+B6 I had enough. C4
+C4 Of what? BADEND
+C4 Ok. Let's lock in. A5
+
+A8 I'm aware. Hai really wanted to test the choice grid. C5
+C5 Then isn't this technically a dating sim with Hai then? A9
+C5 Understood o7 B7
+
+A9 Don't dig to deep. D4
+D4 That's weird tho. BADEND
+D4 Let's get back on topic B7
+
+A6 I guess that's my favorite color then. D6
+D6 Specifically what color? B8
+D6 Anyways, anything else you're curious about me? B7
+
+B7 Are you a dog or cat person? D7
+D7 I love dogs! A10
+D7 I love cats! B9
+
+B8 Bruh. This is only a demo, I'm not writing specific code for this. C6
+C6 Huh? BADEND
+
+A10 Woof woof? C7
+C7 stop it. A11
+C7 arf arf arf arf B10
+
+B9 Meow meow? D8
+D8 Make it stop A11
+D8 HISSSSSSSS B10
+
+A11 I'm sorry C8
+C8 You need to reflect. BADEND
+C8 Please don't do that again. BADEND
+
+B10 Enough of the roleplaying. Is there anything you want to do with me? C9
+C9 Not really... BADEND
+C9 How about a date? GOODEND
+
+A13 I'm glad you see me as a person... yknow... with feelings? C12
+C12 Clanker BADEND
+C12 How could I not? B14
+
+B14 Thanks... I really needed to hear that... D13
+D13 No problem. Know that I'm always here. B15
+D13 I take that back, Clanker BADEND
+
+B15 Haha! Glad to hear that. Anyways, are you a dog or cat person? B7
