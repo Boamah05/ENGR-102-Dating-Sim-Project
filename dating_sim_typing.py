@@ -73,11 +73,11 @@ def background_img(val, endCheck):
             if endCheck == True: # Good Ending
                 screen.fill("white")
                 ending_color = "black"
-                ending_text = "GOOD ENDING SCREEN WIP"
+                ending_text = "GOOD ENDING"
             elif endCheck == False: # Bad Ending
                 screen.fill("black")
                 ending_color = "white"
-                ending_text = "BAD ENDING SCREEN WIP"
+                ending_text = "BAD ENDING"
 
             font.size = 25
             font.render_to(screen, (endingx, endingy), ending_text, ending_color)
@@ -552,7 +552,7 @@ def nextDialogue(dialogue, progress, storyline, input = None):
 
             answer = str(input).strip() # In case the players try to pull a fast one
 
-            # Currently checks if it matches 100% (Will be changed to accept 70+%)
+            # Currently checks if it matches 100%
             matchCheck = [choice for choice in choices if choice[0].casefold() == answer.casefold()]
 
             if len(matchCheck) != 1:
@@ -564,12 +564,12 @@ def nextDialogue(dialogue, progress, storyline, input = None):
             progress["last_choice_text"] = text
             progress["last_choice_boxes"] = len(choices)
 
-            if text:
+            if text: # Choice
                 storyline.append(("player", text))
             progress["waiting_for_choice"] = False
             progress["pending_destination"] = destination
             progress["waiting_for_response"] = True
-            progress["response_due"] = pygame.time.get_ticks() + 2500
+            progress["response_due"] = pygame.time.get_ticks() + 2500 # Set up 2500 tick delay
             return
         else: # Response
             text, destination = choices[0]
@@ -577,6 +577,7 @@ def nextDialogue(dialogue, progress, storyline, input = None):
                 storyline.append(("response", text))
             progress["location"] = destination
 
+        # Endings
 
         if destination == "GOODEND":
             storyline.append(("ending", "GOODEND"))
@@ -586,8 +587,6 @@ def nextDialogue(dialogue, progress, storyline, input = None):
 
             return
         
-        # Handling BREAK and CONTINUE
-
         if destination == "BADEND":
             storyline.append(("ending", "BADEND"))
             progress["active"] = False
@@ -862,7 +861,7 @@ if __name__ == "__main__":
     whimsical_font = pygame.freetype.SysFont(whimsical_tuple[3], 30)
 
     # Take lines from dialogue files
-    with open(os.path.join("dating_text", "chat_dialogue.txt"), "r") as chatFile, open(
+    with open(os.path.join("dating_text", "chatgpt_dialogue.txt"), "r") as chatFile, open(
         os.path.join("dating_text", "claude_dialogue.txt"), "r") as claudeFile:
 
         chatLines = [i.strip() for i in chatFile.readlines()]
