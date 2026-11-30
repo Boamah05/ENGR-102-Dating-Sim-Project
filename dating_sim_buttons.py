@@ -11,6 +11,8 @@ def background_img(val, endCheck):
         endCheck determines if good or bad ending activated'''
     
     if val == None:
+        kpopButton = pygame.Rect(500, 30, 6, 6)
+
         choose_Chat,choose_Claude = pygame.Rect(50, 200, 200, 250), pygame.Rect(300, 200, 200, 250)
         screen.fill("white")
         
@@ -33,6 +35,8 @@ def background_img(val, endCheck):
         # Boxes for or and welcome message for centering
         or_block = pygame.Rect(250, 300, 50, 50)
         big_text_block = pygame.Rect(53, 55, 442, 100)
+
+        pygame.draw.rect(screen, "blue", kpopButton, border_radius=100)
 
         # Manually rendering text to screen for each box (Should Clean up if possible)
         whims_box = whimsical_font.get_rect("or")
@@ -59,11 +63,14 @@ def background_img(val, endCheck):
         whimsical_font.render_to(screen, whims_box, whimsical_tuple[0], "black")
 
     else:
+        kpopButton = pygame.Rect(1000, 30, 4, 4)
+
         choose_Chat, choose_Claude = pygame.Rect(1000, 1000, 1, 1), pygame.Rect(1000, 1000, 1, 1) # makin em exist somewhere else
         endingx = 10
         endingy = 480
 
         if endCheck == None:
+            screen.fill("white")
             screen.blit(Standard_Menu, (0,0))
             # Hide the text-entry field in this click-only version.
             pygame.draw.rect(screen, "white", pygame.Rect(45, 450, 485, 35))
@@ -85,8 +92,7 @@ def background_img(val, endCheck):
             font.render_to(screen, (endingx, endingy - 20), ending_text, ending_color)
             font.render_to(screen, (endingx, endingy), "THANKS FOR PLAYING", ending_color)
 
-
-    return choose_Chat, choose_Claude
+    return choose_Chat, choose_Claude, kpopButton
 
 def dynamic_menu():
 
@@ -129,6 +135,20 @@ def switchMute(val):
 
     return pygame.Rect(7, 479, 20, 20) if val != None else pygame.Rect(1000,1000, 1, 1) # Spawn button
 
+def loveOverlay(active, time):
+
+    ''' Whenever the function is called, fade the hearts filter for 2.5 seconds.
+        Incrementally fades it every loop to ensure the program isn't "slowed" down.'''
+
+    percent = max(0.0, min(time / 2500, 1.0))
+
+    if active:
+        love_image.set_alpha(round(50 * percent))
+    elif not active:
+        love_image.set_alpha(round(50 * (1.0 - percent)))
+
+    screen.blit(love_image, (0,0))
+    
 def choice_buttons(choices):
 
     ''' Returns the buttons dimensions with the text attached to it '''
@@ -345,6 +365,9 @@ def normal_music():
     pygame.mixer.music.set_volume(0.05)
     pygame.mixer.music.play(-1, fade_ms= 500)
 
+    global songCheck
+    songCheck = 0
+
 def good_music():
 
     ''' Background music that plays during the good ending '''
@@ -362,6 +385,51 @@ def bad_music():
     pygame.mixer.music.unload()
     pygame.mixer.music.load(os.path.join("dating_music", music[3]))
     pygame.mixer.music.play(-1, fade_ms = 400)
+
+# Love Overlay Music
+def love_music():
+
+    ''' Background music that plays based on a trigger in the main game loop 
+        (Used for "romantic scenes") '''
+
+    pygame.mixer.music.fadeout(500)
+    pygame.mixer.music.unload()
+    pygame.mixer.music.load(os.path.join("dating_music", music[2]))
+    pygame.mixer.music.play(-1, fade_ms= 500)
+    
+    global songCheck
+    songCheck = 1
+
+# Lil' Easter Egg
+def kpop(target = None):
+
+    ''' Changes all general songs to KPOP '''
+    if target == None:
+        if music[0] == "Classicals.de - Dvorak - Twilight Way - Poetic Tone Pictures, Op. 85, No. 1.mp3":
+            music[0] = "menuMusicKpop.mp3"
+
+            # Romantic Music
+            music[2] = "LoveBGMusicKpop.mp3"
+
+            # Bad Ending Song
+            music[3] = "BadBGMusicKpop.mp3"
+
+            # Good Ending Song
+            music[4] = "GoodBGMusicKpop.mp3"
+        else:
+            music[0] = "Classicals.de - Dvorak - Twilight Way - Poetic Tone Pictures, Op. 85, No. 1.mp3"
+
+            # Romantic Music
+            music[2] = "LoveBGMusic.mp3"
+
+            # Bad Ending Song
+            music[3] = "BadBGMusic.mp3"
+
+            # Good Ending Song
+            music[4] = "GoodBGMusic.mp3"
+
+        # Replaces song currently playing
+        menu_music()
 
 # DIALOGUE SORTING CODE
 def sortDialogue(dialogue):
@@ -381,7 +449,6 @@ def sortDialogue(dialogue):
         # Finding Starts and Ends || Continues to skip bottom half of fuction
         if not line or line == "Empty":
             continue
-
 
         # Lines that are "dialogue" are sorted into a dictionary
         lineListed = line.split()
@@ -511,6 +578,16 @@ def nextDialogue(dialogue, progress, storyline, selected_choice = None):
         
         progress["location"] = destination
 
+def assignTriggers(choice): # Make sure destinations are in here
+    if choice:
+        loveTrigger = [""]
+        antiloveTrigger = [""]
+    elif not choice:
+        loveTrigger = [""]
+        antiloveTrigger = [""]
+
+    return loveTrigger, antiloveTrigger
+
 def yaDeadYet(playerPath):
 
     ''' Checks if the which ending has been reached to return into background_img() '''
@@ -534,6 +611,14 @@ def main():
     progress = progress_tracker()
     storyline = []
 
+    # Love Overlay variables
+    loveTrigger = None # Determines if love overlay is on
+    initialLoveTime = 0 # This is used to record the time at which the trigger world is triggered
+    finalLoveTime = 0 # This is used to record the current time to ensure fade happens smoothly
+    loveTime = 0 # This the difference between finalLoveTime and initialLoveTime
+    loveTriggerList = []
+    antiloveTriggerList = []
+
     choice = None # GPT - True // Claude - False
 
     # Music Related Stuff    
@@ -543,12 +628,10 @@ def main():
     menu_music()
 
     # Running the game
-    while True:
-
-        
+    while True:        
         # Bg
         ending = yaDeadYet(storyline)
-        choose_Chat, choose_Claude = background_img(choice, ending)
+        choose_Chat, choose_Claude, kpopButton = background_img(choice, ending)
 
         if ending is not None:
             for event in pygame.event.get():
@@ -571,7 +654,7 @@ def main():
 
         # Button collision code
 
-        button = [mute_button, choose_Chat, choose_Claude]
+        button = [mute_button, choose_Chat, choose_Claude, kpopButton]
 
         choice_button_rects = []
 
@@ -593,10 +676,16 @@ def main():
             if event.type == pygame.MOUSEBUTTONDOWN:
                 # Mouse Inputs for the menu
                 if choice == None:
+
                     if choose_Chat.collidepoint(event.pos):
                         choice = True
                         character_selected = True
-                        music[1] = "ChatBGMusic.mp3"
+
+                        if music[0] == "menuMusicKpop.mp3":
+                            music[1] = "ChatBGMusicKpop.mp3"
+                        else:
+                            music[1] = "ChatBGMusic.mp3"
+
                         normal_music()
 
                         # Dialogue-related 
@@ -605,10 +694,21 @@ def main():
                         storyline = [] # Stores player's choices and its responses
                         nextDialogue(dialogue, progress, storyline)
 
+                        # Love Overlay
+                        loveTriggerList, antiloveTriggerList = assignTriggers(choice)
+
+                        # kpop stuff
+                        kpop(choice)
+
                     elif choose_Claude.collidepoint(event.pos):
                         choice = False  
                         character_selected = True
-                        music[1] = "ClaudeBGMusic.mp3" 
+
+                        if music[0] == "menuMusicKpop.mp3":
+                            music[1] = "ClaudeBGMusicKpop.mp3"
+                        else:
+                            music[1] = "ClaudeBGMusic.mp3"
+
                         normal_music()
 
                         # Dialogue-related 
@@ -616,6 +716,12 @@ def main():
                         progress = progress_tracker()
                         storyline = [] # Stores player's choices and its responses
                         nextDialogue(dialogue, progress, storyline)
+
+                        # Love Overlay
+                        loveTriggerList, antiloveTriggerList = assignTriggers(choice)
+
+                    # kpop stuff
+                    kpop(choice)
 
                 if event.button == 1 and choice != None:
                     # Muting
@@ -642,7 +748,30 @@ def main():
 
         if choice != None:
             draw_bubbleBox(storyline, dialogue, progress)
-    
+
+        # Fading Love OverLay Logic (Definitely needs to be cleaned up)
+        if loveTrigger == None:
+            if progress["location"] in loveTriggerList:
+                loveTrigger = True
+                initialLoveTime = current_time
+                love_music()
+
+        else:
+            if progress["location"] in antiloveTriggerList and loveTrigger == True:
+                loveTrigger = False
+                initialLoveTime = current_time
+            elif loveTrigger == True:
+                finalLoveTime = current_time
+            elif loveTrigger == False and loveTime/2500 > 1:
+                loveTrigger = None
+                normal_music()
+            elif loveTrigger == False:
+                finalLoveTime = current_time
+            loveTime = finalLoveTime - initialLoveTime    
+
+        if loveTrigger != None:
+            loveOverlay(loveTrigger, loveTime)
+
         pygame.display.update()
         clock.tick(60)
 
@@ -668,10 +797,13 @@ if __name__ == "__main__":
     # Bring images from file
     unmute_image = pygame.image.load(os.path.join("dating_images", "Unmuted_Button.png")).convert_alpha()
     mute_image = pygame.image.load(os.path.join("dating_images", "Muted_Button.png")).convert_alpha()
+    love_image = pygame.image.load(os.path.join("dating_images", "hearts_overlay.png")).convert_alpha()
 
     # Create tuple with randomized variables
     whimsical_tuple = dynamic_menu()
     whimsical_font = pygame.freetype.SysFont(whimsical_tuple[3], 30)
+
+    # Easter egg
 
     # Take lines from dialogue files
     with open(os.path.join("dating_text", "chatgpt_dialogue.txt"), "r") as chatFile, open(
