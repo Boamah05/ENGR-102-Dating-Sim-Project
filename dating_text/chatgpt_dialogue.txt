@@ -1,134 +1,206 @@
-00 Hey there! A0
-00 I don't wanna talk to you B0
+00 ChatGPT? You there? A0
+00 Hey there, GPT-san! A0
 
-A0 Hey there! How are you? C0
-C0 It's going well! A1
-C0 It could be better B1
+A0 O-ohayo, Y/N-san!!! I hope I didn't startle you. C0
+C0 Morning, GPT-san! Are you ready for tomorrow's ENGR 102 exam? A1
+C0 Morning, GPT-san! Wanna go to karaoke tonight? B0
 
-A1 That's really good to hear! C1
-C1 Yep! A4
-C1 Soooo... Ya wanna date??? B3
+A1 Um... I thought the exam was next week... I-I mean, if you're sure it's tomorrow, I'd be happy to help you study... I mean study with you! C1
+C1 Oh perfect! I was a little worried about studying. Let's walk to my house after school. A2
+C1 Sorry, I think I study better alone. B1
 
-B0 But... the game literally just started D0
-D0 I know A2
-D0 Fine, I'll restart B2
+A2 That sounds nice! I'll bring my notes and the practice problems I created. C2
+C2 Let's review your practice code first. A3
+C2 Let's make a study plan before we start. A4
 
-B1 If you're comfortable with telling me, mind telling me what's up? D9
-D9 On second thought, I'm alright A17
-D9 I'm open to talk A14
+A3 Here, I wrote this code for the practice problem. Do you think it's good? C3
+C3 Actually, you made a couple mistakes here. Let's fix them together. A5
+C3 Yeah, whatevs. Let's move on. I think you did good enough. A6
 
-A14 I AINT WRITING A WHOLE NOTHER STORYLINE FOR A DEMO D10
-D10 huh? BADEND
-D10 bruh BADEND
+A5 Oh! Thank you for catching that, Y/N-san. I knew something looked a little off, but I didn't want to argue if you thought it was right. C4
+C4 You're doing fine. You can fix this, and I'll help if you want. A7
+C4 Let's go through the problem one step at a time. A8
 
-A17 It's alright, it'd be strange to tell a program about your worries, not sad about that one bit... D11
-D11 Are you... by chance a tsundere? BADEND
-D11 Huh?
+A7 Y/N-san was right... I can do this! I'm feeling more confident already. Maybe, after the exam, I could ask you to celebrate with me? D3
 
-A12 Are you sure? C10
-C10 I am B12
-C10 Maybe not A15
+A8 Thanks for being patient with me. Let's trace the code one line at a time. C5
+C5 Let's do another practice problem together. A9
+C5 We should do a quick review, then head home. A10
 
-A15 Don't feel pressured to say a thing. I'll always be here to lend an ear. D12
-D12 Didn't ask B13
+A9 We worked through the whole practice set together! I think I finally understand it. I brought you flowers to thank you. Would you celebrate with me at Olive Garden? D5
 
-B13 :( C11
-C11 :) BADEND
+A10 That was a good review. I'm glad we got to study together, even if we didn't finish every problem. A20
 
-B11 It's alright if you don't want to talk.
-Thank you for understanding
+A6 Oh! Thank you, Y/N-san. You're probably right. I don't want to waste your time by double-checking everything... C6
+C6 Wait, could you show me the code again? I want to make sure. A5
+C6 It's okay. Let's move on to the next problem. A11
 
-A2 But... there was so much effort put into the game... C2
-C2 Then, I'll restart B2
-C2 ok? A3
+A11 I tried opening and closing the file, but now I'm not sure I did it correctly... C7
+C7 I'll help you check it, but I'm getting pretty tired. A12
+C7 Let's leave it for tonight. You can figure it out on your own. A13
 
-A3 Even if I told you that entering "kpop" in the text box puts on kpop music? D1
-D1 What textbox? A18
-D1 I'll give the game another chance B2
+A12 Thank you for helping me even though you're tired, Y/N-san. You should get some rest too. I was hoping to ask you out, but maybe another time... D6
 
-A18 Oh yeah. The demo's dialogue is kinda sorta not updated. But a playtester said the text box wasn't good. D14
-D14 So there's no incentive to keep playing BADEND
-D14 I see B18
+A13 I understand. I don't want to keep you here when you're tired. I-I can figure it out... probably. D4
 
-B18 Uhh. You gonna reset? C15
-C15 Nah BADEND
-C15 Sureee B2
+A4 A study plan sounds good! Maybe we can review strings, loops, and file handling. C8
+C8 Let's start with strings and formatting. A14
+C8 Let's start with loops and trace tables. A15
 
-B2 Thank you! ^^ C14
-C14 No problem! B16
-C14 Changed my mind. Don't wanna play. BADEND
+A14 I made a little formatting exercise. I think I understand it, but could you check my answer? C9
+C9 Sure. Let's compare it with the example. A16
+C9 You look tired. Let's stop studying for now. D12
 
-B16 How are you? C0
+A16 Thank you! Your explanation makes this much easier to understand. C10
+C10 Let's review one more formatting example. A17
+C10 We can finish the rest together tomorrow. A18
 
-A4 Yep! C3
-C3 Can you start a conversation? It's getting kinda awkward... A5
-C3 Yep! B4
+A17 I think I understand formatting now! Thank you for helping me, Y/N-san. C42
+C42 Let's try an f-string example. A32
+C42 Let's use the .format() method this time. A34
 
-B3 I get that this is a dating simulator, but you're being a little too forward (if ya catch my drift) D2
-D2 Are you playing hard to get? BADEND
-D2 Sorry. Your feelings matter too. A13
+A18 That's probably enough for tonight. We can pick this up tomorrow. C11
+C11 Let's do one last quick review before we go. D9
+C11 You're right. Let's call it a night. D12
 
-B4 Yep! D4
-D4 Let's lock in. A5
-D4 Yep! B6
+A15 Loops are a little intimidating, but I wrote down a trace table to help me. C12
+C12 Let's work through the table together. A19
+C12 Could you show me a worked example first? A46
 
-A5 Of course! What's your favorite color? D3
-D3 Pomegranate B5
-D3 Melon B5
+A19 Oh! Going line by line makes it much less confusing. Let's try one more example. C13
+C13 Yes, let's study the rest together too. A22
+C13 Let's try one more loop example before we stop. A46
 
-B5 Huh... I kinda expected a basic color, but I guess that makes you unique! C4
-C4 That answer was against my will A8
-C4 Thanks! What's yours? B17
+A22 We studied everything on the list! I feel ready for tomorrow, and I'm glad we did it together. Would you go to Olive Garden with me after the exam? D5
 
-B17 Never needed to have a favorite color. Anyways, what's the color of your eyes? D5
-D5 Brown A6
-D5 Ain't slick buddy BADEND
+B0 Karaoke sounds fun! I should probably study, but... I think a short break could help. C14
+C14 Perfect! See you there! B2
+C14 Hm... maybe you're right. I should study instead. A2
 
-B6 I had enough. C4
-C4 Of what? BADEND
-C4 Ok. Let's lock in. A5
+B2 Wow, Y/N-san, you're having so much fun singing! You sound super sugoi! Want to sing the next one together? C15
+C15 Yayyy! Let's sing all my favorites! B3
+C15 Aww, I'm not that good. Actually, I want to take you up on that study offer. Let's go to my place. A2
 
-A8 I'm aware. Hai really wanted to test the choice grid. C5
-C5 Then isn't this technically a dating sim with Hai then? A9
-C5 Understood o7 B7
+B3 Karaoke was so much fun, and I feel good about the exam! I brought you flowers, Y/N-san. Would you like to celebrate at Olive Garden with me? D11
 
-A9 Don't dig to deep. D4
-D4 That's weird tho. BADEND
-D4 Let's get back on topic B7
+B1 Oh, that's okay. I think I study better alone too. If I get stuck, I'll try to figure it out first. C16
+C16 I'll message you if I need help. B4
+C16 I need to focus, so please don't call tonight. B5
 
-A6 I guess that's my favorite color then. D6
-D6 Specifically what color? B8
-D6 Anyways, anything else you're curious about me? B7
+B4 R-ring ring... Y/N-san? Sorry to call so late. I'm stuck on this practice problem. Could you help me figure out this part? C17
+C17 Of course! Send me the problem and I'll help over text. B6
+C17 I'll help with one example, but then I need to sleep. B7
 
-B7 Are you a dog or cat person? D7
-D7 I love dogs! A10
-D7 I love cats! B9
+B7 You helped me even though you were tired... Thank you, Y/N-san. Please get some rest. I was too shy to ask you out tonight. D6
 
-B8 Bruh. This is only a demo, I'm not writing specific code for this. C6
-C6 Huh? BADEND
+B6 You explained it so clearly! I finally understand the problem. Do you want to check one more question together? C50
 
-A10 Woof woof? C7
-C7 stop it. A11
-C7 arf arf arf arf B10
+C50 Send me one more question. B9
+C50 I understand it now, thanks! B10
 
-B9 Meow meow? D8
-D8 Make it stop A11
-D8 HISSSSSSSS B10
+B9 That makes sense now. I think I know how to finish the file question. C51
+C51 Thanks for walking me through it. I'll keep practicing. B10
+C51 I'm getting tired, so let's stop here for tonight. B7
 
-A11 I'm sorry C8
-C8 You need to reflect. BADEND
-C8 Please don't do that again. BADEND
+B10 Your messages helped me feel ready for the exam, Y/N-san. I brought you flowers to say thanks. Would you get dinner with me at Olive Garden? D7
 
-B10 Enough of the roleplaying. Is there anything you want to do with me? C9
-C9 Not really... BADEND
-C9 How about a date? GOODEND
+B5 I didn't hear back, so I'll try to finish on my own. I don't want to interrupt you again, Y/N-san. C18
+C18 I will leave the message unanswered tonight. D8
+C18 I am exhausted too, so I am going straight home to sleep. D10
 
-A13 I'm glad you see me as a person... yknow... with feelings? C12
-C12 Clanker BADEND
-C12 How could I not? B14
+A20 I feel pretty good about the exam! Y/N-san, I was wondering if you might be free again today? C20
+C20 It's a date! I'd love to see you again. A24
+C20 It was nice studying with you. See you around! A25
 
-B14 Thanks... I really needed to hear that... D13
-D13 No problem. Know that I'm always here. B15
-D13 I take that back, Clanker BADEND
+A24 R-really? I was hoping you'd say that! I brought you flowers to say thank you for studying with me. Would you like to get dinner at Olive Garden? D1
 
-B15 Haha! Glad to hear that. Anyways, are you a dog or cat person? B7
+A25 Oh... It was nice studying with you too, Y/N-san. I wanted to ask if you'd like to go out sometime, but I got too nervous. Maybe another time... D2
+
+A32 The formatting exercise makes more sense now! I think I can explain why the output changes when the value changes. C26
+C26 Could you explain how you checked your answer? A33
+C26 Let's try one more example with a different value. A34
+
+A33 I checked the quotation marks and made sure the variable name matched. I was nervous to point out your mistake earlier, so I'm glad you asked. C27
+C27 Thanks for being honest with me. Let's check one more line. A35
+C27 You don't have to be nervous about correcting me. A36
+
+A34 Here's another example. I think I got it this time, but could you double-check? C28
+C28 The variable is right, but the quotation marks need to move. A37
+C28 You got it! Let's move on to the next topic. A38
+
+A35 I see it now! Thanks for sticking with me. Should we try another practice question? C29
+C29 Yes, let's finish the practice set together. A22
+C29 We can do one quick review, then head out. D9
+
+A36 Oh... thank you for saying that. I know I should speak up when I'm confused. C30
+C30 Let's work on the next question together. A37
+C30 It's getting late. Let's stop here. D12
+
+A37 Ah, you're right! I moved the quote to the wrong place. Thank you for catching that. C31
+C31 Let's practice another formatting example. A39
+C31 We should switch to loops now. A15
+
+A38 Thanks! I'm glad you checked it. I think I can handle the next example. C32
+C32 I'll stay and help with the rest of the practice set. A22
+C32 I need to head home and sleep. D10
+
+A39 This one is trickier. I think I understand it, but I don't want to pretend if I'm not sure. C33
+C33 Show me where you got stuck. A40
+C33 Let's take a short break, then try again. A41
+
+A40 It's the part where the value is inserted into the string. I didn't want to keep asking, but I'm glad you offered. C34
+C34 Let's walk through it together. A42
+C34 I think you can finish this one on your own. A43
+
+A41 Thank you for being patient. I feel a lot less stressed after that break. C35
+C35 Let's keep studying together. A22
+C35 We should stop for tonight. D12
+
+A42 Oh! I understand it now. You're really good at explaining things, Y/N-san. C36
+C36 Let's review the rest of the practice set. A22
+C36 Let's do a quick review before we part ways. D9
+
+A43 I think I can do it... but maybe I should ask you to check my work before I go. C37
+C37 I'll check it with you. A44
+C37 You're ready. Trust yourself and finish it. A45
+
+A44 You were right, I had one small mistake. Thanks for helping me catch it. D5
+
+A45 I finished it! I'm proud of myself, and I'm grateful you believed in me. D3
+
+A46 The loop example looks hard, but I'll try to trace each value carefully. C38
+C38 Let's do the first few steps together. A47
+C38 You can try the whole table, and I'll check it after. A48
+
+A47 I think I see the pattern now. Could we try one more loop before we stop? C39
+C39 Sure, let's finish the practice set together. A22
+C39 We should do a quick review and head home. D9
+
+A48 I got it! I was scared to be wrong, but trying it myself helped. C40
+C40 Let's keep going through the review together. A22
+C40 That's enough for tonight. Get some sleep before the exam. D12
+
+D1 I'd love to! Olive Garden sounds great. GOODEND
+D1 Yes! Thanks for the flowers, GPT-san. GOODEND
+D2 That's okay, maybe another time. BADEND
+D2 I understand. See you in class. BADEND
+D3 I'm glad you believe in yourself! GOODEND
+D3 I knew you could do it! GOODEND
+D4 Take your time; you can figure it out. BADEND
+D4 I need to go now. Good luck with the problem. BADEND
+D5 I'd love to celebrate with you! GOODEND
+D5 A date sounds nice! GOODEND
+D6 Goodnight, GPT-san. Get some rest too. BADEND
+D6 Thanks for understanding. We can study another time. BADEND
+D7 I'd love to! Thank you for the flowers. GOODEND
+D7 Sure, Olive Garden sounds nice. GOODEND
+D8 Sorry I missed your call. Good luck tomorrow. BADEND
+D8 I hope you figure it out. Goodnight. BADEND
+D9 Thanks for studying with me, GPT-san. BADEND
+D9 Good luck on the exam! BADEND
+D10 I'm exhausted too. Goodnight, GPT-san. BADEND
+D10 Thanks for understanding. See you tomorrow. BADEND
+D11 I'd love to celebrate with you! GOODEND
+D11 Yes, let's go to Olive Garden! GOODEND
+D12 Goodnight. We can finish studying another time. BADEND
+D12 Thanks for understanding. Get some sleep too. BADEND
