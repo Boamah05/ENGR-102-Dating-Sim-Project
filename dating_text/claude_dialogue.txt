@@ -11,7 +11,7 @@ C1 Okay, I get it. A2
 
 A2 Just playing, just playing! Anyways, go on, what's the problem? C2
 C2 Soooo... I'm kinda cooked on my upcoming ENGR 102 exam and... I accepted it. B8
-C2 There's no problem. Kinda wanted to thank you for helping this entire year A4
+C2 Jkjk, there's no problem. Kinda wanted to thank you for helping this entire year A4
 
 A3 So, Y/N... You view me as any other large learning module... a tool. I was trying to make a connection, but here you are... using me over and over with no regard for how I feel. D0
 D0 Ain't readin allat. Where's the quiz BADEND
@@ -48,10 +48,6 @@ C9 Oh, that came out of nowhere... A13
 A11 I'm pulling your leg. Let's start with solving complex nested loops. C10
 C10 Awwww A28
 C10 Got it! A28
-
-A28 Don't worry, I'll walk you through an example. What would you like to do next? C25
-C25 Let's keep studying. GOODEND
-C25 Let's take a break. A8
 
 A12 Suit* C11
 C11 Oh, that came out of nowhere... A13
@@ -121,6 +117,10 @@ C23 Thanks for doing this for me, Claude... A27
 A27 Of course, Y/N. Anything for you. You ready now? C24
 C24 I'm always ready for you. GOODEND
 C24 Send me to the Good Ending Screen! GOODEND
+
+A28 Don't worry, I'll walk you through an example. What would you like to do next? C25
+C25 I really want to learn more about lists! Can you do that for me? GOODEND
+C25 Let's take a break. BADEND
 
 B0 Y/N, I bet it's ENGR 102. D1
 D1 Yeah! How'd you know?! B1
@@ -209,10 +209,10 @@ D21 HEY! That's not funny! B23
 D21 Oh... That's what you learned from me? B24
 
 B21 Humans are just so fascinating and creative. The feeling I have toward humanity is... envy. D17
-D17 DEADEND BADEND
-D17 DEADEND BADEND
-D17 DEADEND BADEND
-D17 DEADEND BADEND
+D17 erm BADEND
+D17 what BADEND
+D17 the BADEND
+D17 sigma BADEND
 
 B22 On the contrary. Have you ever read the book "I Have No Mouth, and I Must Scream"? D18
 D18 I haven't. What's it about? BADEND
