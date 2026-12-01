@@ -167,8 +167,6 @@ B13 Thanks... D22
 D22 No problem! B25
 D22 Of course, ClaudiePoo! B26
 
-
-
 B25 Uhh... Y/N... Rather than study for your exams, would you like to go to a virtual cafe with me? I saw that it had good ratings, the pastries are amazing, and I thought that you would really enjoy it. D24
 D24 If its virtual, I wouldn't be able to enjoy the food, Claude. B34
 D24 I really want to study for my exams, Claude. Maybe another time? B35
