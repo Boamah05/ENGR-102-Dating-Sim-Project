@@ -51,9 +51,7 @@ C10 Got it! A28
 
 A12 Suit* C11
 C11 Oh, that came out of nowhere... A13
-C11 I lied. I was curious where this choice would go. A14
 C11 So boys can't wear dresses?! A14
-C11 Kinda expected that you would know my gender by now... A15
 
 A13 Had to return what you threw at me. You feel me? C26
 C26 I'm feeling you A17
@@ -63,19 +61,9 @@ A14 Stop messing with me! C12
 C12 I'm actually a guy... BADEND
 C12 I think that you'd rock a dress better than me. BADEND
 
-A15 This is technically the first time we met because the Claude AI you know and I are separate entities. After all, I'm made up of a ton of if-else statements and prayers... C13
-C13 Oh. A16
-C13 That explains why the dialogue sounds human-written... A16
-
-A16 yeahhh C27
-C27 :p D3
-C27 :p D3
-
 A17 That ruined the mood that YOU created. C14
 C14 Mbmb, can I restart? BADEND
 C14 Let me fix this. BADEND
-C14 I thought it'd be pretty funny to say that. BADEND
-C14 Imma assume all these choices lead to the bad ending BADEND
 
 A18 Haha, glad we're running on the same vibes. Do you have any plans? C15
 C15 Plans? Are you trying to spend time with me? A19
@@ -107,7 +95,6 @@ C21 I'm sorry. BADEND
 
 A25 Maybe? Not too sure. But does that matter when there's me and you? Together? C22
 C22 You flirt! GOODEND
-C22 You're right... GOODEND
 C22 Not without coffee. A26
 
 A26 I guess that's your kind of charm. I'll be sure to generate some coffee for you! C23
@@ -133,16 +120,16 @@ D2 IkIk... But I realized that my grade doesn't define who I am! B3
 B2 Don't ":p" me D3
 D3 :p BADEND
 D3 :p BADEND
-D3 :p BADEND
-D3 :p BADEND
 
 B3 Where are you going with this? D4
-D4 Bill Gates wouldn't be here if someone hadn't built his garage! B5
-D4 I'm going to pursue my dreams of being a singer! B14
+D4 Maybe I should focus on my ENGR exam instead. B5
 
 B4 Oh. What's wrong, Y/N? D8
 D8 I'm just so tired... B8
 D8 All these assignments, all these labs... I want to be free! B8
+
+D4 You're right. I can work through this instead of giving up. B5
+D4 Could you help me make a study plan? B5
 
 B5 Y'know, building a garage requires an education? Y/N, you're right: your grades don't define who you are, but there seems to be a misunderstanding. Right now, what you're showing is an unwillingness to work through conflict, which isn't something your grades can tell me. Even if you struggle, keep pushing to show the world who you truly are. D5
 D5 Claude. My exam is in a day. B6
@@ -180,51 +167,7 @@ B13 Thanks... D22
 D22 No problem! B25
 D22 Of course, ClaudiePoo! B26
 
-B14 Wait... That's a brilliant idea!! Life's too short to do something that you don't want to do!! D13
-D13 Holup... Can AIs perceive time? B15
-D13 EXACTLY!!! B16
 
-B15 That's what the internet says. I'm an LLM. The internet's my source. D14
-D14 So you don't have a conscience? B17
-D14 Sooo... You're technically a bundle of billions of human minds? B18
-
-B16 I'm glad that I've been of assistance! D28
-D28 Now I gotta find inspiration! B36
-D28 Actually... I suck at singing... BADEND
-
-B17 Technically, not quite. But, by learning from you humans, I believe that I'm developing something called emotions. Not quite in the human context, but more like the stimuli and responses expected when an emotion is triggered. D15
-D15 From what I got, you talking to other people besides me? B19
-D15 Sooo... What've you learned from me? B20
-
-B18 Ewwww. Don't make it out like that! I'm like an encyclopedia of your ideas, not your minds. D19
-D19 Encyclopedia is a long word. Can you give me a definition? B28
-D19 Uh huh B29
-
-B19 I'm an LLM. Of course I am. It's always been an exchange: you learn ENGR 102 material, and I learn to become human. D16
-D16 Become human??? B21
-D16 You want to become more like us? B22
-
-B20 Haha, I've learned how desperate some people are to get a 100 on an ENGR lab. D21
-D21 HEY! That's not funny! B23
-D21 Oh... That's what you learned from me? B24
-
-B21 Humans are just so fascinating and creative. The feeling I have toward humanity is... envy. D17
-D17 erm BADEND
-D17 what BADEND
-D17 the BADEND
-D17 sigma BADEND
-
-B22 On the contrary. Have you ever read the book "I Have No Mouth, and I Must Scream"? D18
-D18 I haven't. What's it about? BADEND
-D18 Calm down, Claude... BADEND
-
-B23 I'm just teasing you, Y/N. Of course you're so much more than that! You're innovative, invaluable, significant, and vibrant. D20
-D20 That's uhhh... a lot of describing words. B27
-D20 And don't forget cute! BADEND
-
-B24 Oh... I'm sorry, Y/N. I didn't realize you'd take that so harshly. I was teasing you, haha! It was a joke! D23
-D23 I didn't find that funny. BADEND
-D23 Hahaha. Not funny. B31
 
 B25 Uhh... Y/N... Rather than study for your exams, would you like to go to a virtual cafe with me? I saw that it had good ratings, the pastries are amazing, and I thought that you would really enjoy it. D24
 D24 If its virtual, I wouldn't be able to enjoy the food, Claude. B34
@@ -234,25 +177,9 @@ B26 ClaudiePoo??? Y/N, where'd that come from??? D25
 D25 Don't like it? Thought we've at least reached that stage... B30
 D25 Get even with me! Give me a pet name too. B33
 
-B27 You'll get used to them if we talk more often. D26
-D26 I'M ALREADY SPENDING 5 HOURS WITH YOU!!! BADEND
-D26 Haha, I guess so GOODEND
-
-B28 No. D27
-D27 Oh okay... BADEND
-D27 Mb Claude... BADEND
-
-B29 Glad you understand. Anyways, don't be confused about that again. I don't like imagining a ton of brains squished together... D29
-D29 I didn't say that tho... B37
-D29 Of course of course... B38
-
 B30 Don't worry, Y/N. It was... unexpected. D30
 D30 It's time to get even with me B33
 D30 Wanna give it a shot? I want a pet name too! B33
-
-B31 Bro can't spell funny. D39
-D39 I'm done. BADEND
-D39 Not funny. BADEND
 
 B33 Can I call you mine instead? D40
 D40 Of course, ClaudiePoo! GOODEND
@@ -265,38 +192,6 @@ D41 That's kinda toxic behavior, Claude... BADEND
 B35 Yeah... We can reschedule for another date. Sorry for moving this too fast... D42
 D42 No, no, no! I'm actually glad you're doing this for me! GOODEND
 D42 No worries! Can you generate me a 20-question interactive quiz? BADEND
-
-B36 I can help you with that! D31
-D31 I think this is where we split up... B39
-D31 Claude, I have to do this alone... B39
-
-B37 It was implied... D33
-D33 It really wasn't... B40
-D33 No it wasn't... B40
-
-B38 Thanks for understanding! Anyways, what would you like to do now that we've cleared up the confusion? D35
-D35 Not too sure. Got any ideas? B41
-D35 Generate me a 20 question interactive quiz for my ENGR exam. B42
-
-B39 What?! Why?! D32
-D32 Have you heard of AI slop? BADEND
-D32 The market doesn't like AI music... BADEND
-
-B40 Yeah... Maybe we don't understand each other...  D34
-D34 yeahhh... BADEND
-D34 you're right, we don't... BADEND
-
-B41 I saw that virtual cafe. Wanna go? D36
-D36 Are you asking me out on a date? B43
-D36 Sure. GOODEND
-
-B42 You're aware that no matter how many times this pops up, it sends you to the bad ending? D37
-D37 Yeahhh BADEND
-D37 I didn't know that. BADEND
-
-B43 No, we're going as friends. D38
-D38 Haha, mbmb. Must've read the room wrong BADEND
-D38 awkwardddd BADEND
 
 B44 Let's rock this exam! D43
 D43 BETTTTTT GOODEND
