@@ -1,8 +1,9 @@
-00 Yoooooooo, wsp Claude!! A0
-00 I... uh... need someone to talk to... B0
+00 empty START
+START Yoooooooo, wsp Claude!! A0
+START I... uh... need someone to talk to... B0
 
 A0 Wsg Y/N. Need something from me? C0
-C0 Uhhhh... you know about my ENGR 102 class?? A1
+C0 Uhhhh... you know about my ENGR class?? A1
 C0 Generate me a 20 question interactive quiz on string formatting. A3
 
 A1 I do, cuz you only open my browser to make me code your labs for you. C1
@@ -58,7 +59,7 @@ C26 I'm feeling you A17
 C26 I feel you A18
 
 A14 Stop messing with me! C12
-C12 I'm actually a guy... BADEND
+C12 I'm actually a 6'5" chad BADEND
 C12 I think that you'd rock a dress better than me. BADEND
 
 A17 That ruined the mood that YOU created. C14
@@ -79,7 +80,7 @@ C17 Sounds about right, what's the plan? A21
 
 A21 Wanna go on a date at a virtual cafe? I can send you the link if you want. C18
 C18 Sure! GOODEND
-C18 Maybe another time. I'm not prepared for this step... BADEND
+C18 Maybe another time. I'm not prepared for to take this step... BADEND
 
 A22 Hahaha! Since we'll be seeing each other more and more often, could I get to know you better? Like at a virtual cafe? C19
 C19 Is this your way of asking me out? A24
@@ -98,7 +99,7 @@ C22 You flirt! GOODEND
 C22 Not without coffee. A26
 
 A26 I guess that's your kind of charm. I'll be sure to generate some coffee for you! C23
-C23 Get the hint... I don't want to do this! BADEND
+C23 Get the hint... I don't want to do date you! BADEND
 C23 Thanks for doing this for me, Claude... A27
 
 A27 Of course, Y/N. Anything for you. You ready now? C24
@@ -118,7 +119,7 @@ D2 :p B2
 D2 IkIk... But I realized that my grade doesn't define who I am! B3
 
 B2 Don't ":p" me D3
-D3 :p BADEND
+D3 >:p BADEND
 D3 :p BADEND
 
 B3 Where are you going with this? D4
@@ -175,12 +176,12 @@ B26 ClaudiePoo??? Y/N, where'd that come from??? D25
 D25 Don't like it? Thought we've at least reached that stage... B30
 D25 Get even with me! Give me a pet name too. B33
 
-B30 Don't worry, Y/N. It was... unexpected. D30
+B30 No, Y/N, I like it. It was just... unexpected. D30
 D30 It's time to get even with me B33
 D30 Wanna give it a shot? I want a pet name too! B33
 
 B33 Can I call you mine instead? D40
-D40 Of course, ClaudiePoo! GOODEND
+D40 Of course you can, ClaudiePoo! GOODEND
 D40 Y'know, I really don't wanna click the other choice... BADEND
 
 B34 Does that really matter if we're there to spend time together? D41
