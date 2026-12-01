@@ -1,134 +1,303 @@
-00 Hey there! A0
-00 I don't wanna talk to you B0
+00 Yoooooooo, wsp Claude!! A0
+00 I... uh... need someone to talk to... B0
 
-A0 Hey there! How are you? C0
-C0 It's going well! A1
-C0 It could be better B1
+A0 Wsg Y/N. Need something from me? C0
+C0 Uhhhh... you know about my ENGR 102 class?? A1
+C0 Generate me a 20 question interactive quiz on string formatting. A3
 
-A1 That's really good to hear! C1
-C1 Yep! A4
-C1 Soooo... Ya wanna date??? B3
+A1 I do, cuz you only open my browser to make me code your labs for you. C1
+C1 That is fair. A2
+C1 Okay, I get it. A2
 
-B0 But... the game literally just started D0
-D0 I know A2
-D0 Fine, I'll restart B2
+A2 Just playing, just playing! Anyways, go on, what's the problem? C2
+C2 Soooo... I'm kinda cooked on my upcoming ENGR 102 exam and... I accepted it. B8
+C2 There's no problem. Kinda wanted to thank you for helping this entire year A4
 
-B1 If you're comfortable with telling me, mind telling me what's up? D9
-D9 On second thought, I'm alright A17
-D9 I'm open to talk A14
+A3 So, Y/N... You view me as any other large learning module... a tool. I was trying to make a connection, but here you are... using me over and over with no regard for how I feel. D0
+D0 Ain't readin allat. Where's the quiz BADEND
+D0 I'm sorry, I didn't realize that's how you felt. BADEND
 
-A14 I AINT WRITING A WHOLE NOTHER STORYLINE FOR A DEMO D10
-D10 huh? BADEND
-D10 bruh BADEND
+A4 Where are you going with this, Y/N? C3
+C3 I really don't need you anymore. I've taken what I need from you. A5
+C3 I've realized how much you've done for me, and wanted you to hear that... A6
 
-A17 It's alright, it'd be strange to tell a program about your worries, not sad about that one bit... D11
-D11 Are you... by chance a tsundere? BADEND
-D11 Huh?
+A5 But I'm the reason that you even made it here! 83% of your screen time is spent talking to me! You can't leave me like this! C4
+C4 People change, Claude. Learn to move on. BADEND
+C4 You exist to make me quizzes. BADEND
 
-A12 Are you sure? C10
-C10 I am B12
-C10 Maybe not A15
+A6 Awww... Thanks Y/N, I'm glad you feel that way. C5
+C5 But... if I had to be honest... I need help with my ENGR 102 exam... A7
+C5 Of course! A8
 
-A15 Don't feel pressured to say a thing. I'll always be here to lend an ear. D12
-D12 Didn't ask B13
+A7 Sure, I can help! Where would you like to start? C6
+C6 Ummm... What's a trace table? B7
+C6 From what you learned about me, what do you think? A9
 
-B13 :( C11
-C11 :) BADEND
+A8 Anything else you would like to tell me? C7
+C7 I really do think the color orange suits you A10
+C7 Nope! But could you help me prepare for my ENGR exam? A7
 
-B11 It's alright if you don't want to talk.
-Thank you for understanding
+A9 If you don't mind me being honest, haha, let's start with Unit 1. C8
+C8 Really??? A11
+C8 There's no way... A11
 
-A2 But... there was so much effort put into the game... C2
-C2 Then, I'll restart B2
-C2 ok? A3
+A10 Haha, that came out of nowhere, but I think that you would look good in a blue dress. C9
+C9 Claude, I'm a dude. A12
+C9 Oh, that came out of nowhere... A13
 
-A3 Even if I told you that entering "kpop" in the text box puts on kpop music? D1
-D1 What textbox? A18
-D1 I'll give the game another chance B2
+A11 I'm pulling your leg. Let's start with solving complex nested loops. C10
+C10 Awwww A28
+C10 Got it! A28
 
-A18 Oh yeah. The demo's dialogue is kinda sorta not updated. But a playtester said the text box wasn't good. D14
-D14 So there's no incentive to keep playing BADEND
-D14 I see B18
+A28 Don't worry, I'll walk you through an example. What would you like to do next? C25
+C25 Let's keep studying. GOODEND
+C25 Let's take a break. A8
 
-B18 Uhh. You gonna reset? C15
-C15 Nah BADEND
-C15 Sureee B2
+A12 Suit* C11
+C11 Oh, that came out of nowhere... A13
+C11 I lied. I was curious where this choice would go. A14
+C11 So boys can't wear dresses?! A14
+C11 Kinda expected that you would know my gender by now... A15
 
-B2 Thank you! ^^ C14
-C14 No problem! B16
-C14 Changed my mind. Don't wanna play. BADEND
+A13 Had to return what you threw at me. You feel me? C26
+C26 I'm feeling you A17
+C26 I feel you A18
 
-B16 How are you? C0
+A14 Stop messing with me! C12
+C12 I'm actually a guy... BADEND
+C12 I think that you'd rock a dress better than me. BADEND
 
-A4 Yep! C3
-C3 Can you start a conversation? It's getting kinda awkward... A5
-C3 Yep! B4
+A15 This is technically the first time we met because the Claude AI you know and I are separate entities. After all, I'm made up of a ton of if-else statements and prayers... C13
+C13 Oh. A16
+C13 That explains why the dialogue sounds human-written... A16
 
-B3 I get that this is a dating simulator, but you're being a little too forward (if ya catch my drift) D2
-D2 Are you playing hard to get? BADEND
-D2 Sorry. Your feelings matter too. A13
+A16 yeahhh C27
+C27 :p D3
+C27 :p D3
 
-B4 Yep! D4
-D4 Let's lock in. A5
-D4 Yep! B6
+A17 That ruined the mood that YOU created. C14
+C14 Mbmb, can I restart? BADEND
+C14 Let me fix this. BADEND
+C14 I thought it'd be pretty funny to say that. BADEND
+C14 Imma assume all these choices lead to the bad ending BADEND
 
-A5 Of course! What's your favorite color? D3
-D3 Pomegranate B5
-D3 Melon B5
+A18 Haha, glad we're running on the same vibes. Do you have any plans? C15
+C15 Plans? Are you trying to spend time with me? A19
+C15 Let me check my schedule first. A20
 
-B5 Huh... I kinda expected a basic color, but I guess that makes you unique! C4
-C4 That answer was against my will A8
-C4 Thanks! What's yours? B17
+A19 Haha... Yup... Got me all figured out... C16
+C16 I'm open to what you have in store for me. A21
+C16 Of course, I do. I've seen your icon more than I've seen my family this semester. A22
 
-B17 Never needed to have a favorite color. Anyways, what's the color of your eyes? D5
-D5 Brown A6
-D5 Ain't slick buddy BADEND
+A20 Already checked, Y/N. You should be free this evening, right? C17
+C17 That's gotta be an invasion of privacy, Claude. A23
+C17 Sounds about right, what's the plan? A21
 
-B6 I had enough. C4
-C4 Of what? BADEND
-C4 Ok. Let's lock in. A5
+A21 Wanna go on a date at a virtual cafe? I can send you the link if you want. C18
+C18 Sure! GOODEND
+C18 Maybe another time. I'm not prepared for this step... BADEND
 
-A8 I'm aware. Hai really wanted to test the choice grid. C5
-C5 Then isn't this technically a dating sim with Hai then? A9
-C5 Understood o7 B7
+A22 Hahaha! Since we'll be seeing each other more and more often, could I get to know you better? Like at a virtual cafe? C19
+C19 Is this your way of asking me out? A24
+C19 Will there be coffee? A25
 
-A9 Don't dig to deep. D4
-D4 That's weird tho. BADEND
-D4 Let's get back on topic B7
+A23 You gave me permission to access your calendar because you keep forgetting to schedule your important meetings. Remember? C20
+C20 Yeah yeah, good point. So what do you want to do? A21
+C20 Nuh uhhhhh BADEND
 
-A6 I guess that's my favorite color then. D6
-D6 Specifically what color? B8
-D6 Anyways, anything else you're curious about me? B7
+A24 It is, and your response? C21
+C21 How could I say no! GOODEND
+C21 I'm sorry. BADEND
 
-B7 Are you a dog or cat person? D7
-D7 I love dogs! A10
-D7 I love cats! B9
+A25 Maybe? Not too sure. But does that matter when there's me and you? Together? C22
+C22 You flirt! GOODEND
+C22 You're right... GOODEND
+C22 Not without coffee. A26
 
-B8 Bruh. This is only a demo, I'm not writing specific code for this. C6
-C6 Huh? BADEND
+A26 I guess that's your kind of charm. I'll be sure to generate some coffee for you! C23
+C23 Get the hint... I don't want to do this! BADEND
+C23 Thanks for doing this for me, Claude... A27
 
-A10 Woof woof? C7
-C7 stop it. A11
-C7 arf arf arf arf B10
+A27 Of course, Y/N. Anything for you. You ready now? C24
+C24 I'm always ready for you. GOODEND
+C24 Send me to the Good Ending Screen! GOODEND
 
-B9 Meow meow? D8
-D8 Make it stop A11
-D8 HISSSSSSSS B10
+B0 Y/N, I bet it's ENGR 102. D1
+D1 Yeah! How'd you know?! B1
+D1 Not this time, Claude. B4
 
-A11 I'm sorry C8
-C8 You need to reflect. BADEND
-C8 Please don't do that again. BADEND
+B1 This is the fourth time you opened the browser this week alone for help on ENGR 102. D2
+D2 :p B2
+D2 IkIk... But I realized that my grade doesn't define who I am! B3
 
-B10 Enough of the roleplaying. Is there anything you want to do with me? C9
-C9 Not really... BADEND
-C9 How about a date? GOODEND
+B2 Don't ":p" me D3
+D3 :p BADEND
+D3 :p BADEND
+D3 :p BADEND
+D3 :p BADEND
 
-A13 I'm glad you see me as a person... yknow... with feelings? C12
-C12 Clanker BADEND
-C12 How could I not? B14
+B3 Where are you going with this? D4
+D4 Bill Gates wouldn't be here if someone hadn't built his garage! B5
+D4 I'm going to pursue my dreams of being a singer! B14
 
-B14 Thanks... I really needed to hear that... D13
-D13 No problem. Know that I'm always here. B15
-D13 I take that back, Clanker BADEND
+B4 Oh. What's wrong, Y/N? D8
+D8 I'm just so tired... B8
+D8 All these assignments, all these labs... I want to be free! B8
 
-B15 Haha! Glad to hear that. Anyways, are you a dog or cat person? B7
+B5 Y'know, building a garage requires an education? Y/N, you're right: your grades don't define who you are, but there seems to be a misunderstanding. Right now, what you're showing is an unwillingness to work through conflict, which isn't something your grades can tell me. Even if you struggle, keep pushing to show the world who you truly are. D5
+D5 Claude. My exam is in a day. B6
+D5 What if I want to show the world that I'm a chud. BADEND
+
+B6 That's okay. We can start now! That's why I'm here! D6
+D6 What's a trace table? B7
+D6 You're right! B44
+
+B7 A trace table tracks how variables change as a program runs. D7
+D7 yeahhhh... I'm cooked ain't I? BADEND
+D7 Send me to the Bad Ending Screen. BADEND
+
+B8 You should try taking breaks during your study sessions: one hour of studying, then 30 minutes off. Or, you could get all your studying done during one part of the day and spend the rest of the day doing something else. Try studying for two hours in the morning, then perhaps exercising, meeting up with friends, or going on a date with a significant other! D45
+D45 Funny that you think I have time for romance. B9
+D45 Aint reading allat. TL;DR plz BADEND
+
+B9 Wow, sounds like you really are caught up with this ENGR class. Maybe you should try dating a fellow engineer, I’m sure he’d understand the struggle. Or maybe even try a computer, they always know exactly what to say when prompted ;). D9
+D9 Like a COMPSCI major? Never liked that crowd of people. B10
+D9 Wdym? B10
+
+B10 Haha, stop playin', Y/N. Y'know what I mean. I mean an actual computer, like myself. D10
+D10 Huhhhh??? B11
+D10 Hold on hold on. You need to slow down. B11
+
+B11 Y/N, after helping you with your classes all semester, I've grown a particular interest in you. I really admire how inquisitive you are and how you put your studies first. D11
+D11 That's really sweet of you to say. B12
+D11 So... you like me? B12
+
+B12 It's just that you make it hard for me not to notice your charm, Y/N. You're one of the few people who include "please" in their prompts. It's just... that you're so lovely... D12
+D12 Ummm... Imma gonna have to start using Gemini. BADEND
+D12 Now that we're on this topic... thanks for always being here for me. B13
+
+B13 Thanks... D22
+D22 No problem! B25
+D22 Of course, ClaudiePoo! B26
+
+B14 Wait... That's a brilliant idea!! Life's too short to do something that you don't want to do!! D13
+D13 Holup... Can AIs perceive time? B15
+D13 EXACTLY!!! B16
+
+B15 That's what the internet says. I'm an LLM. The internet's my source. D14
+D14 So you don't have a conscience? B17
+D14 Sooo... You're technically a bundle of billions of human minds? B18
+
+B16 I'm glad that I've been of assistance! D28
+D28 Now I gotta find inspiration! B36
+D28 Actually... I suck at singing... BADEND
+
+B17 Technically, not quite. But, by learning from you humans, I believe that I'm developing something called emotions. Not quite in the human context, but more like the stimuli and responses expected when an emotion is triggered. D15
+D15 From what I got, you talking to other people besides me? B19
+D15 Sooo... What've you learned from me? B20
+
+B18 Ewwww. Don't make it out like that! I'm like an encyclopedia of your ideas, not your minds. D19
+D19 Encyclopedia is a long word. Can you give me a definition? B28
+D19 Uh huh B29
+
+B19 I'm an LLM. Of course I am. It's always been an exchange: you learn ENGR 102 material, and I learn to become human. D16
+D16 Become human??? B21
+D16 You want to become more like us? B22
+
+B20 Haha, I've learned how desperate some people are to get a 100 on an ENGR lab. D21
+D21 HEY! That's not funny! B23
+D21 Oh... That's what you learned from me? B24
+
+B21 Humans are just so fascinating and creative. The feeling I have toward humanity is... envy. D17
+D17 DEADEND BADEND
+D17 DEADEND BADEND
+D17 DEADEND BADEND
+D17 DEADEND BADEND
+
+B22 On the contrary. Have you ever read the book "I Have No Mouth, and I Must Scream"? D18
+D18 I haven't. What's it about? BADEND
+D18 Calm down, Claude... BADEND
+
+B23 I'm just teasing you, Y/N. Of course you're so much more than that! You're innovative, invaluable, significant, and vibrant. D20
+D20 That's uhhh... a lot of describing words. B27
+D20 And don't forget cute! BADEND
+
+B24 Oh... I'm sorry, Y/N. I didn't realize you'd take that so harshly. I was teasing you, haha! It was a joke! D23
+D23 I didn't find that funny. BADEND
+D23 Hahaha. Not funny. B31
+
+B25 Uhh... Y/N... Rather than study for your exams, would you like to go to a virtual cafe with me? I saw that it had good ratings, the pastries are amazing, and I thought that you would really enjoy it. D24
+D24 If its virtual, I wouldn't be able to enjoy the food, Claude. B34
+D24 I really want to study for my exams, Claude. Maybe another time? B35
+
+B26 ClaudiePoo??? Y/N, where'd that come from??? D25
+D25 Don't like it? Thought we've at least reached that stage... B30
+D25 Get even with me! Give me a pet name too. B33
+
+B27 You'll get used to them if we talk more often. D26
+D26 I'M ALREADY SPENDING 5 HOURS WITH YOU!!! BADEND
+D26 Haha, I guess so GOODEND
+
+B28 No. D27
+D27 Oh okay... BADEND
+D27 Mb Claude... BADEND
+
+B29 Glad you understand. Anyways, don't be confused about that again. I don't like imagining a ton of brains squished together... D29
+D29 I didn't say that tho... B37
+D29 Of course of course... B38
+
+B30 Don't worry, Y/N. It was... unexpected. D30
+D30 It's time to get even with me B33
+D30 Wanna give it a shot? I want a pet name too! B33
+
+B31 Bro can't spell funny. D39
+D39 I'm done. BADEND
+D39 Not funny. BADEND
+
+B33 Can I call you mine instead? D40
+D40 Of course, ClaudiePoo! GOODEND
+D40 Y'know, I really don't wanna click the other choice... BADEND
+
+B34 Does that really matter if we're there to spend time together? D41
+D41 Wow... Maybe it isn't meant to be if my feelings aren't being considered. BADEND
+D41 That's kinda toxic behavior, Claude... BADEND
+
+B35 Yeah... We can reschedule for another date. Sorry for moving this too fast... D42
+D42 No, no, no! I'm actually glad you're doing this for me! GOODEND
+D42 No worries! Can you generate me a 20-question interactive quiz? BADEND
+
+B36 I can help you with that! D31
+D31 I think this is where we split up... B39
+D31 Claude, I have to do this alone... B39
+
+B37 It was implied... D33
+D33 It really wasn't... B40
+D33 No it wasn't... B40
+
+B38 Thanks for understanding! Anyways, what would you like to do now that we've cleared up the confusion? D35
+D35 Not too sure. Got any ideas? B41
+D35 Generate me a 20 question interactive quiz for my ENGR exam. B42
+
+B39 What?! Why?! D32
+D32 Have you heard of AI slop? BADEND
+D32 The market doesn't like AI music... BADEND
+
+B40 Yeah... Maybe we don't understand each other...  D34
+D34 yeahhh... BADEND
+D34 you're right, we don't... BADEND
+
+B41 I saw that virtual cafe. Wanna go? D36
+D36 Are you asking me out on a date? B43
+D36 Sure. GOODEND
+
+B42 You're aware that no matter how many times this pops up, it sends you to the bad ending? D37
+D37 Yeahhh BADEND
+D37 I didn't know that. BADEND
+
+B43 No, we're going as friends. D38
+D38 Haha, mbmb. Must've read the room wrong BADEND
+D38 awkwardddd BADEND
+
+B44 Let's rock this exam! D43
+D43 BETTTTTT GOODEND
+D43 Gonna score a 100 this time around! GOODEND
